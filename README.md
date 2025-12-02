@@ -1,9 +1,9 @@
 # ProfEtVous
 
-ProfEtVous est une application web sécurisée permettant de mettre en relation des élèves et des professeurs pour des cours particuliers.
+Projet d'application qui met en relation des professeurs indépendants proposant des cours particuliers et des élèves souhaitant s’abonner et payer pour ces cours.
+Les élèves peuvent choisir les professeurs les mieux notés, et l’administrateur gagne un pourcentage de commission sur les transactions.
 
-
-##  Objectif
+##  Objectifs
 
 * Mettre en relation élèves et professeurs
 * Authentification sécurisée (JWT)
@@ -12,6 +12,35 @@ ProfEtVous est une application web sécurisée permettant de mettre en relation 
 * Notes et évaluations des professeurs
 * Interface moderne et sécurisée
 
+
+## Prérequis et installations
+
+Pour utiliser le projet, il faut installer sur votre machine :
+
+1. **Node.js** (version 18 ou supérieure) : moteur JavaScript pour le backend et le frontend.
+   [https://nodejs.org/](https://nodejs.org/)
+
+2. **PNPM** : gestionnaire de packages pour installer toutes les dépendances.
+   Installation via npm :
+
+   ```bash
+   npm install -g pnpm
+   ```
+
+3. **Git** : pour cloner le projet et gérer les versions.
+   [https://git-scm.com/](https://git-scm.com/)
+
+4. **Visual Studio Code** : éditeur de code recommandé.
+   [https://code.visualstudio.com/](https://code.visualstudio.com/)
+
+5. **PostgreSQL** : base de données pour stocker les informations sur les professeurs, les élèves et les cours.
+   [https://www.postgresql.org/](https://www.postgresql.org/)
+
+## Informations complémentaires
+
+* Les élèves notent les professeurs et les mieux notés sont mis en avant.
+* L’application est sécurisée : mots de passe hachés, authentification avec JWT.
+* Ce README permet de cloner, installer et lancer le projet facilement.
 
 ## Technologies utilisées
 
@@ -37,7 +66,7 @@ ProfEtVous est une application web sécurisée permettant de mettre en relation 
 * Git / GitHub
 
 
-## 💻 Installation et lancement
+## Installation et lancement
 
 ### 1-Cloner le projet
 
